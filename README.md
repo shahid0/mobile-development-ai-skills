@@ -296,4 +296,4 @@ Output process:
 
 ## Author
 
-Created by [shahid0](https://github.com/shahid0), an iOS app developer building practical AI-agent workflows for real mobile development.
+Created by [Shahid Hussain](https://shahidhussain.dev/) ([shahid0](https://github.com/shahid0)), a senior mobile & web engineer building practical AI-agent workflows for real mobile development.
